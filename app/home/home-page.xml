@@ -1,10 +1,8 @@
-<Page navigatingTo="onNavigatingTo" xmlns="http://schemas.nativescript.org/tns.xsd">
-    
-    <ActionBar>
-        <Label text="Home" />
-    </ActionBar>
-
-    <GridLayout>
-        <!-- Add your page content here -->
-    </GridLayout>
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" class="page">
+  <ActionBar title="Bienvenida" />
+  <StackLayout class="p-20" verticalAlignment="middle" horizontalAlignment="center">
+    <Label text="¡Hola! " class="h1" textAlignment="center" />
+    <Label text="Pulsa el botón para ir al contador" class="p-10" textAlignment="center" />
+    <Button text="Ir al contador" class="btn btn-primary mt-20" tap="onNavigateTap" />
+  </StackLayout>
 </Page>

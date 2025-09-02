@@ -3,3 +3,10 @@
 
 /* Place any CSS rules you want to apply on both iOS and Android here.
 This is where the vast majority of your CSS code goes. */
+.h1 { font-size: 28; font-weight: bold; }
+.h2 { font-size: 20; }
+.p-20 { padding: 20; }
+.mt-20 { margin-top: 20; }
+.mb-10 { margin-bottom: 10; }
+.mb-20 { margin-bottom: 20; }
+.btn { padding: 12; }
