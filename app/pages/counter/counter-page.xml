@@ -1,0 +1,11 @@
+<Page navigatingTo="onNavigatingTo" class="page">
+  <ActionBar title="Contador" />
+  <StackLayout class="p-20">
+    <Label text="Contador" class="h2 text-center" />
+    <Label text="{{ count }}" class="h1 text-center m-20" />
+
+    <Button text="Incrementar" tap="onIncrement" class="btn btn-primary m-b-10" />
+    <Button text="Reiniciar" tap="onReset" class="btn btn-outline m-b-10" />
+    <Button text="Volver" tap="onBack" class="btn btn-secondary" />
+  </StackLayout>
+</Page>
